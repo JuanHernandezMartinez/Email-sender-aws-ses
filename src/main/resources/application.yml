@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: correo
+  cloud:
+    aws:
+      region:
+        static: ${AWS_REGION}
